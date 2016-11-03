@@ -6,5 +6,5 @@ We sync from the main Gentoo mirror at least once a week, sometimes more often.
 
 In the meantime, have some links:
 
-* [Proposed constitution](/constitution)
-* [How to convert your existing Gentoo install](/converting-gentoo)
+* [Proposed constitution](./constitution)
+* [How to convert your existing Gentoo install](./converting-gentoo)
