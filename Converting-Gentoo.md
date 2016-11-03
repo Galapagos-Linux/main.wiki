@@ -10,7 +10,8 @@ This document describes how to convert your existing Gentoo install to a Galapag
 1. Go to your `/etc/portage/repos.conf` directory (or open the file)
 2. Remove the `gentoo.conf` file, or remove the `[gentoo]` configuration block
 3. Insert the following into `galapagos.conf` (or `repos.conf` if it is not a directory):
-  ```[galapagos]
+  ```
+  [galapagos]
   priority = 0
   location = /usr/portage
   sync-type = git
@@ -19,7 +20,8 @@ This document describes how to convert your existing Gentoo install to a Galapag
   ```
 4. Open your `/usr/share/portage/config/repos.conf` file
 5. Remove the contents and add the following:
-  ```[DEFAULT]
+  ```
+  [DEFAULT]
   main-repo = galapagos
 
   [galapagos]
