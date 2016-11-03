@@ -15,7 +15,8 @@ This document describes how to convert your existing Gentoo install to a Galapag
   location = /usr/portage
   sync-type = git
   sync-uri = git://github.com/Galapagos-Linux/main.git
-  auto-sync = Yes```
+  auto-sync = Yes
+  ```
 4. Open your `/usr/share/portage/config/repos.conf` file
 5. Remove the contents and add the following:
   ```[DEFAULT]
@@ -25,7 +26,8 @@ This document describes how to convert your existing Gentoo install to a Galapag
   location = /usr/portage
   sync-type = git
   sync-uri = git://github.com/Galapagos-Linux/main.git
-  auto-sync = yes```
+  auto-sync = yes
+  ```
 
 # Final touches
 * You will need to update all your overlays to have `galapagos` as your master.
