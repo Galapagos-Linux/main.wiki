@@ -6,7 +6,7 @@ We sync from the main Gentoo mirror at least once a week, sometimes more often.
 
 Please file bugs on the GitHub issue tracker against `main`. We will eventually set up a custom GitLab instance or something.
 
-Want to help? [Here's a list of things you can do right now!](./TODO)
+Want to help? [Here's a list of things you can do right now!](./TODO) All contributions are welcome. You don't have to know how to write ebuilds, even. All talents are welcome.
 
 In the meantime, have some links:
 
