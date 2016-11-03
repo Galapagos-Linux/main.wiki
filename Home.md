@@ -8,6 +8,8 @@ Please file bugs on the GitHub issue tracker against `main`. We will eventually 
 
 Want to help? [Here's a list of things you can do right now!](./TODO) All contributions are welcome. You don't have to know how to write ebuilds, even. All talents are welcome.
 
+If you would like to upstream any of our work, a courtesy notice on IRC would be appreciated (but strictly optional).
+
 In the meantime, have some links:
 
 * [Proposed constitution](./constitution)
