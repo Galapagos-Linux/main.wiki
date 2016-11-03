@@ -4,6 +4,8 @@ Galapagos Linux is a distribution created due to discontent with the bureaucracy
 
 We sync from the main Gentoo mirror at least once a week, sometimes more often.
 
+Please file bugs on the GitHub issue tracker against `main`. We will eventually set up a custom GitLab instance or something.
+
 In the meantime, have some links:
 
 * [Proposed constitution](./constitution)
