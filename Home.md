@@ -1,0 +1,10 @@
+Welcome to the Galapagos Linux wiki!
+
+Galapagos Linux is a distribution created due to discontent with the bureaucracy and dispute resolution policies of Gentoo Linux. We are for now a derivative distribution (and not much different than an overlay), but watch this space. More is coming!
+
+We sync from the main Gentoo mirror at least once a week, sometimes more often.
+
+In the meantime, have some links:
+
+* [Proposed constitution](/constitution)
+* [How to convert your existing Gentoo install](/converting-gentoo)
