@@ -6,6 +6,7 @@ Here's a list of things that need to be done.
 * Add patches to `sys-apps/portage` to make galapagos the default distribution
 * Website (@awilfox is working on it)
 * Identify and fix outstanding security issues in packages
+* **Recruit developers**
 
 # Important
 * Tree clean out packages that have been masked for a long time
