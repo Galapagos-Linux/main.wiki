@@ -1,0 +1,18 @@
+Here's a list of things that need to be done.
+
+# Urgent
+* Get CI working that does a repoman run on each push (and possibly reverts the repo upon failure?)
+* Work on getting real infrastructure up that isn't github
+* Spin live CD's
+* Add patches to `sys-apps/portage` to make galapagos the default distribution
+* Website (@awilfox is working on it)
+* Fix outstanding security issues in packages
+
+# Important
+* Tree clean out packages that have been masked for a long time
+* Begone, `cdrom.eclass` and anything that requires it
+* Rebrand
+
+# Nice to have
+* Binary integration with apk from @awilfox and Adélie Linux
+* Tools from Adélie
