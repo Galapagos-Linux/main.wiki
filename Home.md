@@ -6,6 +6,8 @@ We sync from the main Gentoo mirror at least once a week, sometimes more often.
 
 Please file bugs on the GitHub issue tracker against `main`. We will eventually set up a custom GitLab instance or something.
 
+Want to help? [Here's a list of things you can do right now!](./TODO)
+
 In the meantime, have some links:
 
 * [Proposed constitution](./constitution)
