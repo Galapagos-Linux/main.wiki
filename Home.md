@@ -1,6 +1,6 @@
 Welcome to the Galapagos Linux wiki!
 
-Galapagos Linux is a distribution created due to discontent with the bureaucracy and dispute resolution policies of Gentoo Linux. We are for now a derivative distribution (think "overlay plus"), but watch this space. More is coming!
+Galapagos Linux is a distribution created due to discontent with the bureaucracy and dispute resolution policies of Gentoo Linux. We are for now a derivative distribution rather than a fork (think "overlay plus"), but watch this space. More is coming!
 
 We sync from the main Gentoo mirror at least once a week, sometimes more often.
 
