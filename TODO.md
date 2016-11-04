@@ -10,7 +10,7 @@ Here's a list of things that need to be done.
 
 # Important
 * Tree clean out packages that have been masked for a long time
-* Begone, `cdrom.eclass` and anything that requires it
+* Begone, `cdrom.eclass` and anything that requires it (bug #1)
 * Rebrand
 * Spin live CD's
 * Add more stuff that we should have that Gentoo doesn't (Steam would be nice, for instance...)
