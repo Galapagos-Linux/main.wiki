@@ -22,4 +22,4 @@ The Gentoo tree has a great deal of abandonware in it. It's time for much of it 
 In the course of Galapagos development, ebuilds will become shadowed by us; that is to say, Gentoo's ebuilds will be overwritten by our modified versions, or removed. The policy is as follows:
 
 * ebuilds added or removed by us and kept by Gentoo are to stay removed unless there is a maintainer willing to step up and it meets the abandonware/security guidelines
-* ebuilds modified by us are to prefer our changes, except at maintainer discretion
+* ebuilds modified by us are to prefer our changes upon updates, except at maintainer discretion
