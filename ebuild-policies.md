@@ -36,5 +36,5 @@ It is not always clear in Gentoo when to do a revision bump and is entirely left
 
 ## eclasses
 1. Revision bumps are not necessary for bug fixes to the eclass
-2. Revision bumps are not necessary for adding or removing functionality, as long as it does not affect existing ebuilds in any way
+2. Revision bumps are not necessary for adding or removing functionality, as long as it does not affect existing ebuilds
 3. All other changes (including intrusive changes, rewriting the eclass, serious semantic changes, etc.) must result in a revision bump, **OR** a gradual phaseout of deprecated features in the eclass and transition to new ones; the latter is preferred in all cases
