@@ -23,4 +23,5 @@ In the course of Galapagos development, ebuilds will become shadowed by us; that
 
 * ebuilds added or removed by us and kept by Gentoo are to stay removed unless there is a maintainer willing to step up and it meets the abandonware/security guidelines
 * ebuilds modified by us are to prefer our changes upon updates, except at maintainer discretion
-* Revision bumps are mandatory for any changes to Gentoo ebuilds. Usual Gentoo rules apply otherwise.
+* Revision bumps are mandatory for any changes to Gentoo ebuilds; usual Gentoo rules apply otherwise
+* Revision bumps are mandatory for EAPI changes (which can potentially change build semantics), USE flag changes, or any other changes to the behaviour of the build (no matter how tiny); when in doubt, just bump it
