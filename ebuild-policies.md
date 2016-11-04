@@ -16,6 +16,7 @@ The Gentoo tree has a great deal of abandonware in it. It's time for much of it 
   * Exceptions will be made on a case-by-case basis and the packages affected re-evaluated periodically
 * Packages are to be masked for 30 days for removal to allow users to transition; any alternatives are to be mentioned
 * Packages that have lagged behind for more than 3 versions and have no open bugs in Gentoo or Galapagos are ok to mask and then remove
+  * The sole exception: packages in `@system` (or `@system` dependencies) may not be removed without prior discussion
 * Packages obsoleted by another package are to be masked accordingly and a transition plan created by the maintainer
 
 # Shadowing of ebuilds
