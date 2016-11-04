@@ -29,4 +29,4 @@ In the course of Galapagos development, ebuilds will become shadowed by us; that
 It is not always clear in Gentoo when to do a revision bump and is entirely left to developer opinion. Our policy strives to be objective.
 
 1. Revision bumps are not necessary for build fixes, **ONLY** if the ebuild could never be built to begin with (for example, due to a syntax error)
-2. All other changes to the ebuild must result in a revision bump, no matter how small, even if it is just an `inherit` statement or EAPI bump (rationale: even small changes could result in new bugs)
+2. All other changes to the ebuild must result in a revision bump, no matter how small, even if it is just an `inherit` statement, EAPI bump, or a simple build fix for a **new** build failure (rationale: even small changes could result in new bugs)
