@@ -11,7 +11,7 @@ Security is job #1 at Galapagos. We take security very seriously. Gentoo has a t
 # Abandonware policy
 The Gentoo tree has a great deal of abandonware in it. It's time for much of it to go. This reduces QA burden as well as purging packages that simply bloat the tree and are of no use.
 
-* **No upstream, no keeping** - if there is no active upstream for the package (defined as having a release within 3 years and responsive to issues, though can be accelerated if upstream gives notice), it can't be kept, it doesn't matter if it's still in use or not
+* **No upstream, no keeping** - if there is no active upstream for the package (defined as having a release within 2 years AND is not responsive to issues (both conditions must be met), though can be accelerated if upstream gives notice), it can't be kept, it doesn't matter if it's still in use or not
 * Packages are to be masked for 30 days for removal to allow users to transition; any alternatives are to be mentioned
 * Packages that have lagged behind for more than 3 versions and have no open bugs in Gentoo or Galapagos are ok to mask and then remove
 * Packages obsoleted by another package are to be masked accordingly and a transition plan created by the maintainer
