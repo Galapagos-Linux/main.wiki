@@ -4,7 +4,7 @@ The policies in place are largely the same as Gentoo's, but with some special di
 Security is job #1 at Galapagos. We take security very seriously. Gentoo has a track record of... [not](https://news.ycombinator.com/item?id=12829526).
 
 * ebuilds are to be bumped for fixed security issues and insecure ebuilds masked
-* All security issues shall have a Galapagos Security Advisory (GaSA) in the same format as Gentoo's GSA's
+* All security issues shall have a Galapagos Security Advisory (GaSA) in the same format as Gentoo's GLSA's
 * Upstream are to be notified of any security issues we discover
 * Insecure ebuilds masked for security issues are to be removed within 30 days, **no exceptions**
 
