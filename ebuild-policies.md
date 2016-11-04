@@ -23,6 +23,10 @@ In the course of Galapagos development, ebuilds will become shadowed by us; that
 
 * ebuilds added or removed by us and kept by Gentoo are to stay removed unless there is a maintainer willing to step up and it meets the abandonware/security guidelines
 * ebuilds modified by us are to prefer our changes upon updates, except at maintainer discretion
-* Revision bumps are mandatory for any changes to Gentoo ebuilds; usual Gentoo rules apply otherwise
-* Revision bumps are mandatory for EAPI changes (which can potentially change build semantics), USE flag changes, or any other changes to the behaviour of the build (no matter how tiny); when in doubt, just bump it
-* The only case where a revision bump is not necessary is for a build fix, if the package has never built before due to an inherent fault in the ebuild
+* Revision bumps are mandatory for any changes to Gentoo ebuilds
+
+# Revision bumping
+It is not always clear in Gentoo when to do a revision bump and is entirely left to developer opinion. Our policy strives to be objective.
+
+1. Revision bumps are not necessary for build fixes, **ONLY** if the ebuild could never be built to begin with (for example, due to a syntax error)
+2. All other changes to the ebuild must result in a revision bump, no matter how small, even if it is just an `inherit` statement or EAPI bump (rationale: even small changes could result in new bugs)
