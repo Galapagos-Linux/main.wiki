@@ -47,4 +47,4 @@ Gentoo has most of the devs right now. That is a fact we can't ignore, and we sh
 Bearing in mind...
 
 # Be cordial to Gentoo upstream
-No matter how salty you are about Gentoo, there is a lot to be said about not biting the hand that feeds us. That doesn't mean not encouraging devs to join us, but that does mean contributing things to upstream where possible (like bugfixes). This also means that changes proposed to PMS need to be cleared through them.
+No matter how salty you are about Gentoo, there is a lot to be said about not biting the hand that feeds us or maintaining good relations with our upstream. That doesn't mean not encouraging devs to join us, but that does mean contributing things to upstream where possible (like bugfixes). This also means that changes proposed to PMS need to be cleared through them.
