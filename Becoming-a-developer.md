@@ -12,7 +12,7 @@ Most developers don't even interact with other developers on IRC or the mailing 
 
 To give you an idea, only 37% of developers participate in a typical council election, which is rarely very competitive (about two people on council for each person contesting).
 
-Though these politics rarely affect end-users unless they interact with the distribution, users should think carefully about what goes into making their distribution. Angry or disgruntled developers may perform subpar work or have serious QA issues in their packages. Everyone who runs Gentoo has seen first-hand (especially if they run ~arch) problems at some point, often from frustrated devs or aren't in communication with other devs about changes in other components.
+Though these politics rarely affect end-users unless they interact with the distribution, users should think carefully about what goes into making their distribution. Angry or disgruntled developers may perform subpar work or have serious QA issues in their packages. The lack of communication between some developers who maintain your software has led to breakages in the past. Everyone who runs Gentoo has seen first-hand (especially if they run ~arch) problems at some point, often from frustrated devs or aren't in communication with other devs about changes in other components.
 
 The QA issues cropping up alone, and resistance to automated QA, should be enough to put users off.
 
