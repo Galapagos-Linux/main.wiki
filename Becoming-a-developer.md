@@ -1,0 +1,13 @@
+How to become a Galapagos developer and why you should:
+
+# Ask an existing developer
+Until we get enough critical mass of people to institute a real recruitment project, for now you ask any other developer if you want in.
+
+# Prove you know your stuff
+This isn't like Gentoo's process, although if you are a Gentoo developer, you are by proxy a Galapagos developer. If you wish to contribute more directly and you are a Gentoo developer, we will take this as proof you know your stuff. Otherwise, we will ask some questions of you and see what role you are fit for, if there is a need for that role at present.
+
+# Decide what you want to do
+There is a list of [issues](https://github.com/Galapagos-Linux/main/issues) and a TODO on the wiki you can look at if you want to help. It may be also useful to look at [our goals](https://github.com/Galapagos-Linux/main/wiki/Goals-of-Galapagos) and decide how you want to help.
+
+# But why?
+Galapagos aims to build an awesome community of friendly developers, where user and developer exist in symbiosis. Helping develop Galapagos means improving a product which has the potential to be free of the shackles of Gentoo's bureaucracy, user hostility, and alpha-male mentality.
