@@ -6,6 +6,8 @@ Although some changes are radical, Gentoo aims to be a useful metadistribution. 
 
 A lot of GLEP's should probably be adopted into Galapagos, but some are not applicable to us (or should be dropped). Galapagos aims to follow PMS and will use Portage for the forseeable future.
 
+Galapagos simply aims to repair Gentoo's problems, not throw out the baby with the bathwater.
+
 # Don't be a dick
 I want this to be a project mantra. The only thing that matters in Galapagos is your contributions and content of your character, nothing else. Everyone will be treated with the same respect owed to them. Everyone has their own dignity (a desire for to be respected and acknowledged), and this must be taken into account in all interactions. Always remember that no one in the project except the actively malicious wants to bring down Galapagos, or destroy the distribution, but rather improve it.
 
