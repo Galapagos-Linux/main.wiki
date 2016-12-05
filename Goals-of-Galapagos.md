@@ -18,12 +18,12 @@ Assholes create a hidden drain on the project and lead to a few people doing all
 # Flat project structure
 I have no desire to impose a specific structure on the project, but understand that one has to be chosen. However, I do not believe in project leads. Gentoo is not a business. Gentoo is a distribution. We are all volunteers and no one gets to tell anyone else what to do, although what is and is not allowed is determined by the distribution itself. Galapagos should be run accordingly.
 
-So, remove the pointless middle management that contributes to Gentoo's organisational inertia. No more project leads. Projects will still exist, and there will obviously be rules (everything has rules, even the universe, get used to it), but they will be run in a egalitarian manner with low intervention from whatever equivalent of council we come up with.
+So, remove the pointless middle management that contributes to Gentoo's organisational inertia. No more project leads. Projects will still exist, and there will obviously be rules (everything has rules, even the universe, get used to it), but they will be run in a egalitarian manner with low intervention from whatever equivalent of council we come up with. Each element of bureaucracy we add equals overhead. More overhead is less code written.
 
 This goes in hand with...
 
 # Consensus based decision making
-My experience with Wikipedia shows consensus-based decision making works well as a system, if people wilfully cooperate. So long as people act within a framework of rules, this decision making process will work just fine for Galapagos. Obviously, there may be some actions from council, but they should be extremely rare and limited to "we're in legal trouble" or settling disputes where no consensus can be reached (but is necessary) rather than the strong-arm of council in Gentoo as it stands.
+My experience with Wikipedia shows consensus-based decision making works well as a system, if people wilfully cooperate. So long as people act within a framework of rules, this decision making process will work just fine for Galapagos. Obviously, there may be some actions from council, but they should be extremely rare and limited to "we're in legal trouble" or settling disputes where no consensus can be reached (but is necessary) rather than the strong-arm of council in Gentoo as it stands. If you can't think of a reason to have that as a backstop ("these situations should never come up"), you've already got the right idea and why having a backstop will be harmless in most cases (rather than a pill you'll have to take after the fact, like most of Gentoo's organisational creep).
 
 # Purge obsolete/dead packages from the tree
 Gentoo has a lot of old packages that need to be removed. I already covered the procedure in the constitution. Repoman scans should be performed, as well as checking old CVS commit logs to see when packages were last updated (and if they're essential).
