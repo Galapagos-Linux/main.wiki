@@ -1,5 +1,5 @@
 # Outline
-The goals I have in mind for Galapagos (though I don't wish to impose too much order) are pretty easily summed up.
+The goals I have in mind for Galapagos (though I don't wish to impose too much order, but that may be due to the fact I'm a Discordian) are pretty easily summed up.
 
 # Galapagos is mostly what Gentoo aims for
 Although some changes are radical, Gentoo aims to be a useful metadistribution. This also means a lot of "hard decisions" are left to users rather than the distribution itself. I have no desire to change that.
