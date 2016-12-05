@@ -33,8 +33,11 @@ Gentoo has some automated QA infrastructure, but I would like to go above and be
 
 There should be regular bots that flag packages that have had no updates for multiple years. This may require some digging in the old gx86 repo.
 
+# Automation (or semi-automation) of tedious tasks
+I believe certain tasks like purging packages from the tree should be semi-automated. Simple EAPI bumps  could be done in a semi-automated fashion as well.
+
 # No bums
-Gentoo has an undertakers policy that's pretty much never enforced. If you don't commit in 6 months without going away, you should be removed.
+Gentoo has an undertakers policy that's pretty much never enforced. If you don't commit in 6 months without going away, you should be removed. Same with the infrastructure team, who are notorious in Gentoo for doing things like letting mirrorstats rot for two years.
 
 Anyone who doesn't participate in a project for that period of time should also be removed. People who join a project simply to have a voice at the table and don't contribute shouldn't be part of that project. Gentoo has a big problem with the latter especially.
 
