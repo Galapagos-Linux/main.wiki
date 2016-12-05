@@ -16,6 +16,8 @@ Though these politics rarely affect end-users unless they interact with the dist
 
 The QA issues cropping up alone, and resistance to automated QA, should be enough to put users off.
 
+**TL;DR** do you want [people like this](http://bio.sumptuouscapital.com/) in your distro?
+
 ## Surely it can't be that bad?
 Why would we have made another distribution, knowing how much effort would be required?
 
