@@ -37,3 +37,6 @@ There should be regular bots that flag packages that have had no updates for mul
 Gentoo has an undertakers policy that's pretty much never enforced. If you don't commit in 6 months without going away, you should be removed.
 
 Anyone who doesn't participate in a project for that period of time should also be removed. People who join a project simply to have a voice at the table and don't contribute shouldn't be part of that project. Gentoo has a big problem with the latter especially.
+
+# For now, use Gentoo as upstream
+Gentoo has most of the devs right now. That is a fact we can't ignore, and we should take advantage of the nature of open source and use that to our advantage. Funtoo uses Gentoo as an upstream for this reason. We will continue to do so for now, but our changes will take precedence. git merge is a wonderful thing.
