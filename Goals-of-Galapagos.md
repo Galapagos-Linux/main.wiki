@@ -7,14 +7,14 @@ Although some changes are radical, Gentoo aims to be a useful metadistribution. 
 A lot of GLEP's should probably be adopted into Galapagos, but some are not applicable to us (or should be dropped). Galapagos aims to follow PMS and will use Portage for the forseeable future.
 
 # Don't be a dick
-I want this to be a project mantra. The only thing that matters in Galapagos is your contributions and content of your character, nothing else. Everyone will be treated with the same respect owed to them. Everyone has their own dignity (a desire for to be respected and acknowledged), and this must be taken into account in all interactions.
+I want this to be a project mantra. The only thing that matters in Galapagos is your contributions and content of your character, nothing else. Everyone will be treated with the same respect owed to them. Everyone has their own dignity (a desire for to be respected and acknowledged), and this must be taken into account in all interactions. Always remember that no one in the project except the actively malicious wants to bring down Galapagos, or destroy the distribution, but rather improve it.
 
 If you don't like someone, don't make it into a vendetta, unless they are being a genuine dick or passive-aggressive (but that goes against the rule of not being a dick anyway). It is natural that there will be people you don't like in the project. That's just the nature of it all. There may be some people a little abrasive at times or say things they regret; that's okay. What isn't okay is a consistent pattern of being rude to people that, most of the time, leaves people feeling worse than when they first came into the conversation.
 
 Assholes create a hidden drain on the project and lead to a few people doing all the work as people leave or get put off from joining. This rule should be the most important.
 
 # Flat project structure
-I have no desire to impose a specific structure on the project. I do not believe in project leads, for instance. Gentoo is not a business. Gentoo is a distribution. We are all volunteers and no one gets to tell anyone else what to do, although what is and is not allowed is determined by the distribution itself.
+I have no desire to impose a specific structure on the project, but understand that one has to be chosen. However, I do not believe in project leads. Gentoo is not a business. Gentoo is a distribution. We are all volunteers and no one gets to tell anyone else what to do, although what is and is not allowed is determined by the distribution itself. Galapagos should be run accordingly.
 
 So, remove the pointless middle management that contributes to Gentoo's organisational inertia. No more project leads. Projects will still exist, and there will obviously be rules (everything has rules, even the universe, get used to it), but they will be run in a egalitarian manner with low intervention from whatever equivalent of council we come up with.
 
