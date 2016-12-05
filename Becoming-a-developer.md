@@ -12,5 +12,7 @@ This isn't like Gentoo's process, although if you are a Gentoo developer, you ar
 # Decide what you want to do
 There is a list of [issues](https://github.com/Galapagos-Linux/main/issues) and a TODO on the wiki you can look at if you want to help. It may be also useful to look at [our goals](https://github.com/Galapagos-Linux/main/wiki/Goals-of-Galapagos) and decide how you want to help.
 
+You can also maintain Galapagos-only packages if you so desire.
+
 # But why?
 Galapagos aims to build an awesome community of friendly developers, where user and developer exist in symbiosis. Helping develop Galapagos means improving a product which has the potential to be free of the shackles of Gentoo's bureaucracy, user hostility, and alpha-male mentality.
