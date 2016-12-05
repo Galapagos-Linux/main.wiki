@@ -12,8 +12,17 @@ To give you an idea, only 37% of developers participate in a typical council ele
 
 Though these politics rarely affect end-users unless they interact with the distribution, users should think carefully about what goes into making their distribution. Angry, disgruntled, or overworked developers may perform subpar work or have serious QA issues in their packages. Everyone who runs Gentoo has seen first-hand (especially if they run ~arch) problems at some point, often from overworked devs, or devs who aren't in communication with other devs about changes in other components.
 
+The QA issues cropping up alone, and resistance to automated QA, should be enough to put users off.
+
+## Surely it can't be that bad?
+Why would we have made another distribution, knowing how much effort would be required?
+
 ## We need your help
-We need people to build our fledgling community. We are experienced people who have been running Gentoo for years, and aren't some fly-by-night operation by some teenagers. Considerable thought has gone into this project and alternatives were carefully considered first. But we can't do it alone. Join us and help us out!
+We offer an alternative to this toxicity, but we can't do it without your help. We need people to build our fledgling community.
+
+We ourselves are experienced people who have been running Gentoo for years, and aren't some fly-by-night operation by some teenagers. Considerable thought has gone into this project and alternatives (including contributing to Gentoo forks) were carefully considered first.
+
+Join us and help us out!
 
 # Decide what you want to do
 There is a list of [issues](https://github.com/Galapagos-Linux/main/issues) and a TODO on the wiki you can look at if you want to help. It may be also useful to look at [our goals](https://github.com/Galapagos-Linux/main/wiki/Goals-of-Galapagos) and decide how you want to help.
