@@ -1,5 +1,8 @@
 How to become a Galapagos developer and why you should:
 
+# Disclaimer
+This process will possibly change at some point, but for now we don't have enough people to do it any other way.
+
 # Ask an existing developer
 Until we get enough critical mass of people to institute a real recruitment project, for now you ask any other developer if you want in.
 
