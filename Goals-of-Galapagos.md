@@ -43,3 +43,8 @@ Anyone who doesn't participate in a project for that period of time should also 
 
 # For now, use Gentoo as upstream
 Gentoo has most of the devs right now. That is a fact we can't ignore, and we should take advantage of the nature of open source and use that to our advantage. Funtoo uses Gentoo as an upstream for this reason. We will continue to do so for now, but our changes will take precedence. git merge is a wonderful thing.
+
+Bearing in mind...
+
+# Be cordial to Gentoo upstream
+No matter how salty you are about Gentoo, there is a lot to be said about not biting the hand that feeds us. That doesn't mean not encouraging devs to join us, but that does mean contributing things to upstream where possible (like bugfixes). This also means that changes proposed to PMS need to be cleared through them.
