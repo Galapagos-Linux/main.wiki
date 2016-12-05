@@ -8,6 +8,8 @@ Because Gentoo doesn't see themselves as having a problem, though it is clear to
 
 Gentoo often has people doing multiple jobs who become indispensable because they are chronically short-handed, due to the rotten attitudes within that put off most developers. Most developers don't even interact with other developers on IRC or the mailing list, preferring to avoid the politics, which increases the net toxicity by having no one stand up to the bullies or alpha-males. This isn't what fostering a community should be about.
 
+To give you an idea, only 37% of developers participate in a typical council election, which is rarely very competitive (about two people on council for each person contesting).
+
 Though these politics rarely affect end-users unless they interact with the distribution, users should think carefully about what goes into making their distribution. Angry, disgruntled, or overworked developers may perform subpar work or have serious QA issues in their packages. Everyone who runs Gentoo has seen first-hand (especially if they run ~arch) problems at some point, often from overworked devs, or devs who aren't in communication with other devs about changes in other components.
 
 ## We need your help
