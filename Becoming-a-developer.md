@@ -6,7 +6,9 @@ Galapagos aims to build an awesome community of friendly developers, where user 
 ## Why don't you fix the problems in Gentoo? Why make Yet Another Linux Distribution™?
 Because Gentoo doesn't see themselves as having a problem, though it is clear to us they do. Council and comrel have actively hindered all reform efforts made, both inside and outside, and are now to the point of actively suppressing dissent through threats of removing developer status.
 
-Gentoo often has people doing multiple jobs who become indispensable because they are chronically short-handed, due to the rotten attitudes within that put off most developers. Most developers don't even interact with other developers on IRC or the mailing list, preferring to avoid the politics, which increases the net toxicity by having no one stand up to the bullies or alpha-males. This isn't what fostering a community should be about.
+Gentoo often has people doing multiple jobs who become indispensable because they are chronically short-handed, due to the rotten attitudes within that put off most developers. These developers often become bitter, mean, and sometimes outright hostile, from overwork.
+
+Most developers don't even interact with other developers on IRC or the mailing list, preferring to avoid the politics, which increases the net toxicity by having no one stand up to the bullies or alpha-males. This isn't what fostering a community should be about.
 
 To give you an idea, only 37% of developers participate in a typical council election, which is rarely very competitive (about two people on council for each person contesting).
 
