@@ -1,0 +1,49 @@
+================================
+ Galapagos Linux Developer List
+================================
+
+This document contains a list of all currently active Galapagos Linux developers, including contact information and areas of interest.
+
+
+@awilfox
+========
+:Name:
+  A\. Wilcox
+:Contact:
+  * IRC: freenode/awilfox
+  * Email: their handle @ adelielinux.org
+:Areas of Interest:
+  * Clang support
+  * KDE
+  * PowerPC architecture
+  * Python
+  * Ruby
+  * Tree cleaning
+  * x86 architecture
+
+
+@Elizafox
+=========
+:Name:
+  Elizabeth Myers
+:Contact:
+  * IRC: freenode/Bureaucat
+  * Email: elizabeth @ interlinked dot me
+:Areas of Interest:
+  * Administration
+  * Infrastructure
+  * MIPS architecture
+  * Python
+  * Spell check (app-spell/*)
+  * x86_64 architecture
+
+@idella4
+========
+:Name:
+  I\. Delaney
+:Contact:
+  * IRC: freenode/idella4
+:Areas of Interest:
+  * Mentoring new developers
+  * Python
+  * Recruitment
