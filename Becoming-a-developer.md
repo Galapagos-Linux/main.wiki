@@ -4,19 +4,11 @@ How to become a Galapagos developer and why you should:
 Galapagos aims to build an awesome community of friendly developers, where user and developer exist in symbiosis. Helping develop Galapagos means improving a product which has the potential to be free of the shackles of Gentoo's bureaucracy, user hostility, and alpha-male mentality.
 
 ## Why don't you fix the problems in Gentoo? Why make Yet Another Linux Distribution™?
-Because Gentoo doesn't see themselves as having a problem, though it is clear to us they do. Council and comrel have actively hindered all reform efforts made, both inside and outside, and are now to the point of actively suppressing dissent through threats of removing developer status.
+Because Gentoo doesn't see themselves as having a problem, though it is clear to us they do. Council and comrel have actively hindered all reform efforts made at fixing the social problems in Gentoo holistically, both inside and outside, and are now to the point of actively suppressing dissent through threats of removing developer status.
 
-Gentoo often has people doing multiple jobs who become indispensable because they are chronically short-handed, due to the rotten attitudes within that put off most developers from working in specific projects. In addition, these people are often left cleaning up the mess from other developers. The developers doing multiple jobs often become bitter, mean, and sometimes outright hostile, from overwork.
+To give you an idea of how hard it is to fix, only 37% of developers participate in a typical council election, which is rarely very competitive (about two people on council for each person contesting). Nonetheless, that represents a turnout of about 200 developers, and convincing 200 people to change the status quo is difficult at best.
 
-Most developers don't even interact with other developers on IRC or the mailing list, preferring to avoid the politics, which increases the net toxicity by having no one stand up to the bullies or alpha-males. This isn't what fostering a community should be about.
-
-To give you an idea, only 37% of developers participate in a typical council election, which is rarely very competitive (about two people on council for each person contesting).
-
-Though these politics rarely affect end-users unless they interact with the distribution, users should think carefully about what goes into making their distribution. Angry or disgruntled developers may perform subpar work or have serious QA issues in their packages. The lack of communication between some developers who maintain your software has led to breakages in the past. Everyone who runs Gentoo has seen first-hand (especially if they run ~arch) problems at some point, often from frustrated devs or aren't in communication with other devs about changes in other components.
-
-The QA issues cropping up alone, and resistance to automated QA, should be enough to put users off.
-
-**TL;DR** do you want [people like this](http://bio.sumptuouscapital.com/) in your distro?
+Though these politics rarely affect end-users unless they interact with the distribution, users should think carefully about what goes into making their distribution.
 
 ## Surely it can't be that bad?
 Why would we have made another distribution, knowing how much effort would be required?
