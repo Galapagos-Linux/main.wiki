@@ -62,15 +62,3 @@ This document contains a list of all currently active Galapagos Linux developers
   * Infrastructure
   * Administration
   * Other 'stuff'
-
-@shentino
-=========
-:Name:
-  Raymond Jennings
-:Contact:
-  * Email: shention <at> gmail.com
-  * IRC: Freenode/Shentino
-  * Skype: shentino
-:Areas of Interest:
-  * QA
-  * Janitorial stuff
