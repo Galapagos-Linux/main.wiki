@@ -51,7 +51,9 @@ The recall election shall proceed as an ordinary election. The vacancy or vacanc
 The powers of the core council will be enumerated below.
 
 ## Arbitration
-An arbitration panel shall be formed, consisting of no fewer than 3 members, none of which may be members of the core council. The arbitration panel handles disputes within the distribution when moderation has failed. It shall have the power to suspend users (or issue partial suspensions like muting or temporary commit access revocation, or partial tree bans), issue warnings, and offer recommendations to resolve the conflict, but a user may not be suspended for longer than 30 days in any case. The arbitration panel shall also have the power to refer developers to the core council for possible expulsion, if they see proper.
+An arbitration panel shall be formed, consisting of no fewer than 3 members, none of which may be members of the core council. The arbitration panel handles disputes within the distribution when moderation has failed, but may only act if the tenets of the distribution, developer tenets, or expectations of civil conduct have been broken in some way.
+
+It shall have the power to suspend users (or issue partial suspensions like muting or temporary commit access revocation, or partial tree bans), issue warnings, and offer recommendations to resolve the conflict, but a user may not be suspended for longer than 30 days in any case. The arbitration panel shall also have the power to refer developers to the core council for possible expulsion, if they see proper.
 
 The arbitration panel shall act in a preventative, not punitive, manner; that is to say, act in a way which causes the offending behaviour(s) to stop.
 
