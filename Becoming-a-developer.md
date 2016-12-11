@@ -16,7 +16,7 @@ Why would we have made another distribution, knowing how much effort would be re
 ## We need your help
 We offer an alternative to this toxicity, but we can't do it without your help. We need people to build our fledgling community.
 
-We ourselves are experienced people who have been running Gentoo for years, and aren't some fly-by-night operation by some teenagers. Considerable thought has gone into this project and alternatives (including contributing to Gentoo forks) were carefully considered first.
+We ourselves are experienced people who have been running Gentoo for years, and aren't some fly-by-night operation by some inexperienced people. Considerable thought has gone into this project and alternatives (including contributing to Gentoo forks) were carefully considered first.
 
 Join us and help us out!
 
