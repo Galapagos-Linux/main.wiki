@@ -1,5 +1,10 @@
 The policies in place are largely the same as Gentoo's, but with some special dispensations for our needs. Reading the Gentoo guidelines is necessary to understand our policies.
 
+# Licensing and trademarks
+All new ebuilds in Galapagos, as well as changes to existing ebuilds, are GPLv2. This is to remain compatible with Gentoo.
+
+When upstreaming any ebuild to Gentoo, the copyright must be assigned to the Gentoo Foundation.
+
 # Security policy
 Security is job #1 at Galapagos. We take security very seriously. Gentoo has a track record of... [not](https://news.ycombinator.com/item?id=12829526).
 
