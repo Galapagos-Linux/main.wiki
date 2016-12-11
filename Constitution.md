@@ -68,13 +68,12 @@ The arbitration panel has the right to refuse to hear any case if they believe o
 All decisions, regardless of disposition, or if the case was refused, may be appealed to council and overturned with a ⅗ vote, or appealed by general vote from all members.
 
 ## Addition and removal of developers
-Developers may be added by a ⅕ vote of the existing developer pool, or by a member of council acting as a sponsor. Developers may only be removed by council or developers with a ⅗ vote. 
+Developers may be added by a ⅕ vote of the existing developer pool, or by a member of the core council acting as a sponsor. Developers may only be removed by council or developers with a ⅗ vote. 
 
 ### Addition of a developer
 Developers must meet the following criteria:
 
 - Show technical competence with a simple examination in their area of interest
-- Allow for new developers
 
 ## Projects and groups
 Developers may form groups or projects with specific goals. The following development projects shall exist:
