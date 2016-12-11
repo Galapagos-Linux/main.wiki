@@ -71,3 +71,6 @@ This document contains a list of all currently active Galapagos Linux developers
   * Email: shention <at> gmail.com
   * IRC: Freenode/Shentino
   * Skype: shentino
+:Areas of Interest:
+  * QA
+  * Janitorial stuff
