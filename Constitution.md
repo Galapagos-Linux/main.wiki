@@ -24,7 +24,7 @@ The distribution shall endeavour to uphold the following tenets:
 - Maintain a diverse and open distribution where anyone is welcome to assist
 
 # Structure
-The organisation shall consist of its developers. The developers shall work to the common goal of furthering the distribution's aims
+The organisation shall consist of its developers. The developers shall work to the common goal of furthering the distribution's aims.
 
 ## Developer tenets
 All the developers shall uphold the following tenets:
@@ -34,61 +34,79 @@ All the developers shall uphold the following tenets:
 - Avoid actions which bring disgrace, shame, or disrepute to the distribution
 - Uphold the goals of the distribution
 
-## Council
-The primary leadership shall consist of a council of no fewer than 3 members, elected by [single transferrable vote](http://en.wikipedia.org/wiki/Single_Transferrable_Vote) by all members of the distribution. Council elections are only considered valid if no fewer than ½ of developers in the distribution vote.
+## Primary governance
+The primary governance of Galapagos is intended to be via consensus-based decision making. Decisions shall be made with the input of all stakeholders in the decision. In the event a decision cannot be reached, the core council or arbitration panel may intervene.
 
-Council elections are compulsory and shall take place over a period of 4 weeks every year. Developers with no acceptable excuse for not voting (illness, vacation, etc.) for the vote shall be removed.
+## Core council
+The primary leadership shall consist of a core council of no fewer than 3 members, elected by [single transferable vote](http://en.wikipedia.org/wiki/Single_Transferrable_Vote) by all members of the distribution. Core council elections are only considered valid if no fewer than 40% of developers in the distribution vote.
 
-Members of council shall not serve more than two total terms, consecutive or non-consecutive.
+Core council elections are compulsory and shall take place over a period of 4 weeks every year. Elections with insufficient turnout may have a follow-up election with mandatory turnout under penalty of removal without a valid excuse.
 
-Members of council, or the whole council, shall be subject to removal from the coucnil if ⅕ of developers successfully submit a signed petition. The member (or members) shall be removed with a ⅗ overall vote. The vacancy or vacancies shall be filled by the normal procedure for electing members of council.
+Members of the core council shall not serve more than two total terms, consecutive or non-consecutive.
+
+Members of the core council, or the whole core council, shall be subject to a recall election if ⅕ of developers successfully submit a signed petition to that effect (using PGP signatures), which must be held within 4 weeks of receiving the petition.
+
+The recall election shall proceed as an ordinary election. The vacancy or vacancies shall be filled by the normal procedure for electing members of the core council.
+
+The powers of the core council will be enumerated below.
 
 ## Arbitration
-An arbitration committee shall be formed, consisting of no fewer than 3 members, none of which may be head of the distribution council. The arbitration committee handles disputes within the distribution between users. It shall have the power to suspend users and issue warnings, but a user may not be suspended for longer than 30 days. The arbitration committee shall also have the power to refer developers to council for expulsion.
+An arbitration panel shall be formed, consisting of no fewer than 3 members, none of which may be members of the core council. The arbitration panel handles disputes within the distribution when moderation has failed. It shall have the power to suspend users and issue warnings, but a user may not be suspended for longer than 30 days. The arbitration panel shall also have the power to refer developers to the core council for possible expulsion, if they see proper.
 
-Arbitration committee members shall be appointed by ⅗ vote of council, or elected by developers. Members may be removed by ⅘ vote of council or developers.
+The arbitration panel shall act in a preventative, not punitive, manner; that is to say, act in a way which causes the offending behaviour(s) to stop.
 
-Users are entitled to arbitration against developers, and developers are entitled to arbitration against users. However, user to user disputes are outside the purview of the arbitration committee. Punishments against users shall be limited to explusion from distribution activities.
+Arbitration panel members shall be appointed by majority vote of the core council, or elected by developers (at the candidate's option). Members may be removed by ⅗ vote of council or developers.
 
-All meetings of the arbitration committee are to be conducted with a public audience (who may be muted). Both sides will have an opportunity to present their side of the dispute. Arbitration committee actions may only be overturned with a ⅗ vote of all members.
+Users are entitled to arbitration against developers, and developers are entitled to arbitration against users. However, user to user disputes are outside the purview of the arbitration panel, except when they occur in official distribution forums. However, punishments against users shall be limited to expulsion from distribution activities.
 
-Members of the arbitration committee shall perform auxillary duty as community moderators, enforcing distribution and developer tenets, and moderating discussions.
+All meetings of the arbitration panel are to be conducted with a public audience (who may be muted). Both sides will have an opportunity to present their side of the dispute.
 
-The arbitration committee has the right to refuse to hear any case if they believe other forms of arbitration will work, or if arbitration is not required.
+Members of the arbitration panel shall perform auxiliary duty as community moderators, enforcing distribution and developer tenets, and moderating discussions.
 
-All decisions, regardless of disposition, or if the case was refused, may be appealed to council and overturned with a ⅗ vote.
+The arbitration panel has the right to refuse to hear any case if they believe other forms of arbitration will work, or if arbitration is not required.
 
-## Creation and removal of developers
-Developers may be added by a ⅗ majority vote of the existing developers, or by council. Developers may only be removed by council or developers with a ⅘ vote.
+All decisions, regardless of disposition, or if the case was refused, may be appealed to council and overturned with a ⅗ vote, or appealed by general vote from all members.
 
-## Groups
-Developers may form groups (or "projects") with specific goals. The following development groups shall exist:
+## Addition and removal of developers
+Developers may be added by a ⅕ vote of the existing developer pool, or by a member of council acting as a sponsor. Developers may only be removed by council or developers with a ⅗ vote. 
+
+### Addition of a developer
+Developers must meet the following criteria:
+
+- Show technical competence with a simple examination in their area of interest
+- Allow for new developers
+
+## Projects and groups
+Developers may form groups or projects with specific goals. The following development projects shall exist:
 
 - ebuild developers
+- infrastructure management
+- core council (a special case of group)
 
 By default, all users are members of the ebuild development group unless otherwise specified.
 
-Subgroups may be created to serve specific aims, such as for Python ebuilds.
+Subgroups or subprojects may be created to serve specific aims, such as for Python ebuilds.
 
-### Group elections
-Groups shall elect a lead by simple majority annually, with elections taking place over a period of 4 weeks. Developer participation is required or they shall be removed from the group. Only members of the group may vote. Users may vote in the election, if special dispensation is granted by the project lead.
+Projects shall be managed using consensus; members may be expelled from a project or group by ⅗ vote of all members, or forcibly removed by the core council or arbitration panel with a ⅗ vote.
 
 ## Non-discrimination
-No user or developer may be discriminated against for any grounds besides personal character. This includes (but is not limited to) race, religion, belief, creed, sex, gender identity, sexual orientation, disability, political affiliation, or sexual habits. Open bigotry shall not be tolerated.
+No user or developer may be discriminated against for any grounds besides personal character. This includes (but is not limited to) race, religion, belief, creed, sex, gender identity, sexual orientation, disability, political affiliation, or sexual habits. Open bigotry shall not be tolerated and may result in expulsion.
 
-Cases under said clause shall be handled by the arbitration committee.
+Cases under said clause shall be handled by the arbitration panel.
 
 # Main tree operations
 * *(**NOTE**: this portion is provisional until a proper procedure a la GLEP's is created; this will then be located there)*
 
-The main tree consists of all the ebuilds in the distribution. They may be edited by anyone in the ebuild developer group. Maintainers shall adopt packages and be responsible for all bugs in the package. Other developers may modify the package, but shall send courtesy notices to the developer in question.
+The main tree consists of all the ebuilds in the distribution. They may be edited by anyone in the ebuild developer group. Maintainers shall adopt packages and be responsible for all bugs in the package. Other developers may modify the package, but must send courtesy notices to the developer in question unless a prior arrangement has been made. No developer shall have exclusive domain over their maintained packages.
 
-Once daily, a pull shall be made from the gentoo main tree into our distribution's, with conflicting packages managed by their respective maintainers.
+At least once daily, a pull shall be made from the Gentoo main tree into Galapagos, with conflicting packages managed by their respective maintainers.
 
 Groups may co-maintain packages, but there must be a responsible person for each package.
 
 # Infrastructure
-Infrastructure shall be managed by the infrastructure committee. All infrastructure operations are to be open to the public, except where sensitive information such as SSL keys are involved.
+Infrastructure shall be managed by the infrastructure project. All infrastructure operations are to be open to the public, except where sensitive information such as SSL keys are involved.
+
+The infrastructure project shall carry out the wishes of council and developers, including adding and removing developers.
 
 # Amendments
 This document may be amended by ⅘ majority of council or developer approval. Amendments may be proposed at any time.
