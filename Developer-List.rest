@@ -28,7 +28,7 @@ This document contains a list of all currently active Galapagos Linux developers
   Elizabeth Myers
 :Contact:
   * IRC: freenode/Bureaucat
-  * Email: elizabeth @ interlinked dot me
+  * Email: elizabeth that funny a symbol interlinked.me
 :Areas of Interest:
   * Administration
   * Infrastructure
