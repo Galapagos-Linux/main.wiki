@@ -1,5 +1,5 @@
 # NOTICE
-This is a draft constitution, a living document, and not yet in effect. For now, consensus-based governance is the rule.
+This is a draft constitution, a living document, and not yet in effect. For now, consensus-based governance amongst all members is the rule.
 
 # Introduction
 This document is a rough draft for a "constitution" for Galapagos. All operations in Galapagos shall be conducted in accordance with the contents of this document.
@@ -35,7 +35,7 @@ All the developers shall uphold the following tenets:
 - Uphold the goals of the distribution
 
 ## Primary governance
-The primary governance of Galapagos is intended to be via consensus-based decision making. Decisions shall be made with the input of all stakeholders in the decision. In the event a decision cannot be reached, the core council or arbitration panel may intervene.
+The primary governance of Galapagos is intended to be via consensus-based decision making. All decisions shall be made with the input of all stakeholders in the decision, until a consensus is reached for what to do. In the event a decision cannot be reached in a reasonable timeframe, the core council or arbitration panel may intervene.
 
 ## Core council
 The primary leadership shall consist of a core council of no fewer than 3 members, elected by [single transferable vote](http://en.wikipedia.org/wiki/Single_Transferrable_Vote) by all members of the distribution. Core council elections are only considered valid if no fewer than 40% of developers in the distribution vote.
