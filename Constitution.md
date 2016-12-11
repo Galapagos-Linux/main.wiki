@@ -1,5 +1,8 @@
+# NOTICE
+This is a draft constitution, a living document, and not yet in effect. For now, consensus-based governance is the rule.
+
 # Introduction
-This document is a rough draft for a "constitution" for [insert distro name]. All operations in [insert distro name] shall be conducted in accordance with the contents of this document.
+This document is a rough draft for a "constitution" for Galapagos. All operations in Galapagos shall be conducted in accordance with the contents of this document.
 
 ## Intent
 This document intends to create a framework for the distribution with the following aims:
