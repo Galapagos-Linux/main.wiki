@@ -65,7 +65,7 @@ Members of the arbitration panel shall perform auxiliary duty as community moder
 
 The arbitration panel has the right to refuse to hear any case if they believe other forms of arbitration will work, or if arbitration is not required.
 
-All decisions, regardless of disposition, or if the case was refused, may be appealed to council and overturned with a ⅗ vote, or appealed by general vote from all members.
+All decisions, regardless of disposition, or if the case was refused, may be appealed to the core council and overturned with a ⅗ vote, or appealed by general vote from all members.
 
 ## Addition and removal of developers
 Developers may be added by a ⅕ vote of the existing developer pool, or by a member of the core council acting as a sponsor. Developers may only be removed by council or developers with a ⅗ vote. 
