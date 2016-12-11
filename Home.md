@@ -13,4 +13,5 @@ If you would like to upstream any of our work, a courtesy notice on IRC would be
 In the meantime, have some links:
 
 * [Proposed constitution](./constitution)
+* [ebuild policies](./ebuild-policies)
 * [How to convert your existing Gentoo install](./converting-gentoo)
