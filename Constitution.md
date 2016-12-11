@@ -57,7 +57,7 @@ The arbitration panel shall act in a preventative, not punitive, manner; that is
 
 Arbitration panel members shall be appointed by majority vote of the core council, or elected by developers (at the candidate's option). Members may be removed by ⅗ vote of council or developers.
 
-Users are entitled to arbitration against developers, and developers are entitled to arbitration against users. However, user to user disputes are outside the purview of the arbitration panel, except when they occur in official distribution forums. However, punishments against users shall be limited to expulsion from distribution activities.
+Users are entitled to arbitration against developers, and developers are entitled to arbitration against users. However, user to user disputes are outside the purview of the arbitration panel, except when they occur in official distribution forums. Punishments against users shall be limited to expulsion from distribution activities.
 
 All meetings of the arbitration panel are to be conducted with a public audience (who may be muted). Both sides will have an opportunity to present their side of the dispute.
 
