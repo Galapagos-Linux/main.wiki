@@ -61,7 +61,7 @@ Users are entitled to arbitration against developers, and developers are entitle
 
 All meetings of the arbitration panel are to be conducted with a public audience (who may be muted). Both sides will have an opportunity to present their side of the dispute.
 
-Members of the arbitration panel shall perform auxiliary duty as community moderators, enforcing distribution and developer tenets, and moderating discussions.
+Members of the arbitration panel shall perform auxiliary duty as community moderators, encouraging developers to follow the distribution and developer tenets, and moderating discussions in a fair and balanced way.
 
 The arbitration panel has the right to refuse to hear any case if they believe other forms of arbitration will work, or if arbitration is not required.
 
