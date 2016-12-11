@@ -3,7 +3,7 @@ Here's a list of things that need to be done.
 # Urgent
 * Get CI working that does a repoman run on each push (and possibly reverts the repo upon failure?)
 * Work on getting real infrastructure up that isn't github
-* Add patches to `sys-apps/portage` to make galapagos the default distribution
+* Add patches to `sys-apps/portage` conf files to make galapagos the default distribution
 * Website (@awilfox is working on it)
 * Identify and fix outstanding security issues in packages
 * **Recruit developers**
