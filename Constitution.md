@@ -71,9 +71,13 @@ All decisions, regardless of disposition, or if the case was refused, may be app
 Developers may be added by a ⅕ vote of the existing developer pool, or by a member of the core council acting as a sponsor. Developers may only be removed by council or developers with a ⅗ vote. 
 
 ### Addition of a developer
-Developers must meet the following criteria:
+Prospective developers must meet the following criteria:
 
 - Show technical competence with a simple examination in their area of interest
+- Illustrate they can keep up with the demands of the area of interest they wish to join
+
+### Removal of a developer
+Removing a developer shall only be performed if the developer does not uphold the tenets of the distribution, fails to be conducive in creating a friendly atmosphere, becomes permanently (or long-term) incapacitated, dies, or fails to perform duties for 6 months or longer.
 
 ## Projects and groups
 Developers may form groups or projects with specific goals. The following development projects shall exist:
