@@ -11,7 +11,7 @@ This document intends to create a framework for the distribution with the follow
 - Enable efficient and fair conflict resolution
 - Explain the rights of users and developers in the process
 - Avoid the need to make things up on the spot
-- Avoid becoming a bloated document prone to rule lawyering (and discouraging [petitfogging](http://en.wiktionary.org/wiki/petitfogging))
+- Avoid becoming a bloated document prone to rule lawyering (and discouraging [pettifogging](http://en.wiktionary.org/wiki/pettifogging))
 - Procedures for amending this document
 
 ## Goal
