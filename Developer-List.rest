@@ -47,18 +47,3 @@ This document contains a list of all currently active Galapagos Linux developers
   * Mentoring new developers
   * Python
   * Recruitment
-
-@veremit
-========
-:Name:
-  Michael Everitt
-:Contact:
-  * Email: m.j.everitt <at> iee.org
-  * IRC: Freenode/veremit[z]
-  * Skype: mjeveritt
-  * Google/Facebook/etc: On Application
-:Areas of Interest:
-  * QA
-  * Infrastructure
-  * Administration
-  * Other 'stuff'
