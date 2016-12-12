@@ -1,0 +1,32 @@
+==================================
+ Galapagos Linux Contributor List
+==================================
+
+This document contains a list of all other currently active Galapagos Linux contributors, including contact information and areas of interest.
+
+@veremit
+========
+:Name:
+  Michael Everitt
+:Contact:
+  * Email: m.j.everitt <at> iee.org
+  * IRC: Freenode/veremit[z]
+  * Skype: mjeveritt
+  * Google/Facebook/etc: On Application
+:Areas of Interest:
+  * QA
+  * Infrastructure
+  * Administration
+  * Other 'stuff'
+
+@shentino
+=========
+:Name:
+  Raymond Jennings
+:Contact:
+  * Email: shention <at> gmail.com
+  * IRC: Freenode/Shentino
+  * Skype: shentino
+:Areas of Interest:
+  * QA
+  * Janitorial stuff
