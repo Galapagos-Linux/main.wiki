@@ -6,6 +6,8 @@ This document describes how to convert your existing Gentoo install to a Galapag
 1. Remove`/usr/portage`
 2. `git clone git@github.com:Galapagos-Linux/main /usr/portage`
 
+If you are a more advanced user, you could change your origin to Galapagos and do a simple `git pull`.
+
 # Convert your `repos.conf` file
 1. Go to your `/etc/portage/repos.conf` directory (or open the file)
 2. Remove the `gentoo.conf` file, or remove the `[gentoo]` configuration block
