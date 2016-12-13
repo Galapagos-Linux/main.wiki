@@ -36,4 +36,5 @@ This document describes how to convert your existing Gentoo install to a Galapag
 # Final touches
 * You will need to update all your overlays to have `galapagos` as your master.
 * Layman is not yet fully integrated with galapagos and thus you may have to change various files (hopefully only once) to change the masters from `gentoo` to `galapagos` to silence `emerge --sync`. Otherwise it works fine.
+* You may want the `extras` overlay for stuff that isn't in the main repo.
 * **Remember to use `emerge --sync` after you're done!**
