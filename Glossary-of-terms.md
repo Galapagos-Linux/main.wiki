@@ -87,3 +87,7 @@ Followed by a number of consecutive instances of :facepalm:
 
 **Lead**: The thing that expands to Pb in the periodic table. Also the things listed in pages of the Gentoo pain projects posing as responsible, informed & conscientious role models of the most desirable, stoic and tinny kind.
 (Yes the contradictions come in multiple layers, consistent only with the gentoo way^TM)
+
+**Leader**: The things absent in the realm of the Gentoo project but works in progress in the fledgling Galapagos
+
+**Management**: The art of executing teamwork engendering collaboration and co-operation between members of a body, be it a voluntary interest group or corporate.  It is the feature that distinguishes the sane, the tempered and the ordered from the Gentoo pain.
