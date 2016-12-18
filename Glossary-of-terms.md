@@ -75,10 +75,15 @@ Followed by a number of consecutive instances of :facepalm:
 
 **Incorporator**: What Oklahoma law says it is
 
-**Trustee**:      The one trusted by the trusters
+**Trustee**:      The one trusted by the trusters; also a member of the Foundation Board
 
 **NPO**:          Not Profitable Org.  Non Profit Organisation..
 
 **Trademark**:    The mark made ny the tradies
 
+**bash**: a package used to operate the object used to apply force to the head of the recipient
 
+**User**: The creatures great and small and miniscule and w/e to whom the Galapagos developers service and deliver the Galapagos o/s. Also the state that leads up to and including _mentoree_.
+
+**Lead**: The thing that expands to Pb in the periodic table. Also the things listed in pages of the Gentoo pain projects posing as responsible, informed & conscientious role models of the most desirable, stoic and tinny kind.
+(Yes the contradictions come in multiple layers, consistent only with the gentoo way^TM)
