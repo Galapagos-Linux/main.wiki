@@ -69,6 +69,8 @@ Followed by a number of consecutive instances of :facepalm:
 
 **Anaconda**:  A bigger mistake than a Python
 
-**RogerX**:    An impertinent and bigoted member of the mainstream of society both preserved and accepted by the mainstream of the Gentoo Project. Enough said
+**RogerX**:        An impertinent and bigoted member of the mainstream of society both preserved and accepted by the mainstream of the Gentoo Project. Enough said
 
-**The Board**: The combined membership of the members of the ...... project
+**The Board**:     The combined membership of the members of the ...... project
+
+**Incorporator**:  What Oklahoma law says it is
