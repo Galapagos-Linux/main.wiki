@@ -102,7 +102,7 @@ Followed by a number of consecutive instances of :facepalm:
 
 **Dogmatic**: The modus operandi of displaced pandas
 
-**Dogmatism**: A statement of rule or dictate drawn from one of the multitudes of religious or secular bibles, available in all good book stores and open source dogmatic distributions 
+**Dogmatism**: A statement of rule or dictate drawn from one of the multitudes of religious or secular bibles, available in all good book stores and dogmatic open source distributions 
 
 **Butterfly**: The complement of dog paddle
 
@@ -110,12 +110,18 @@ Followed by a number of consecutive instances of :facepalm:
 
 **Good kill**: The delusion of acting in servitude of the greater good of the homeland; this endemic social disease is shared by an unexpected duo of quite dissimilar national institutions; the clandestine modern day gestapo, and U.S. law enforcement.
 
+**Bad kill**:  Ooooopsie. lemme try that again?
+
+**Kill**: Got him. Also the process executed (excuse the pun) upon dull colourless and boring unwanted spawned processes in 'unix with a kernel', aka 'my broken system'.
+
 **Snowflake**: An individual with the emotional fortitude of an indulged spoilt brat, almost alpha males with pronounced left cerebral hypertrophy, and sooks. This sub culture of otherwise advanced hominids have been frequently observed running to daddy, aka the comedy relief company, of that other project that shall remain brain er nameless. 
 
-**Blame**: On over rated over used over learned cop out employed by the under informed under the influence of the underwhelming and unconvincing.  
+**Blame**: On over rated over used over learned cop out employed by the under informed under the influence of the underwhelming and unconvincing.
 
-**Argument**: The rationale of the arguably argumentative delivered and dumped upon both the deserving and the undeserving, along with the good the bad and those who were rushed past "hair and make up" 
+**Argument**: The rationale of the arguably argumentative delivered and dumped upon both the deserving and the undeserving, along with the good the bad and those who were rushed past "hair and make up"
 
+**Borked**: Broked
 
+**Grok:** The art of resolving "wtf is going on in there?"
 
 Oh this is sooo fun
