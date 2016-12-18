@@ -61,10 +61,14 @@ Followed by a number of consecutive instances of :facepalm:
 
 **vcs**:     version control system
 
-**goon**:    characters of the series of a bygone age, still adored and adorned by NeddySeagoon
+**goon**:      Characters of the series of a bygone age, still adored and adorned by NeddySeagoon
 
-**GOON**:    a fallen ??????? with the most recognizable reputation in the Gentoo Project 
+**GOON**:      A fallen ??????? with the most recognizable reputation in the Gentoo Project in extremes of black white and 50 shades of grey 
 
-**Python**:  A scripting language named after the eclass of dual eastern european authors
+**Python**:    A scripting language named after the eclass of dual eastern european authors
 
-**RogerX**:  An impertinent and bigoted member of the mainstream of society both preserved and accepted by the mainstream of the Gentoo Project. Enough said 
+**Anaconda**:  A bigger mistake than a Python
+
+**RogerX**:    An impertinent and bigoted member of the mainstream of society both preserved and accepted by the mainstream of the Gentoo Project. Enough said
+
+**The Board**: The combined membership of the members of the ...... project
