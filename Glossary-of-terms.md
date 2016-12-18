@@ -91,3 +91,5 @@ Followed by a number of consecutive instances of :facepalm:
 **Leader**: The things absent in the realm of the Gentoo project but works in progress in the fledgling Galapagos
 
 **Management**: The art of executing teamwork engendering collaboration and co-operation between members of a body, be it a voluntary interest group or corporate.  It is the feature that distinguishes the sane, the tempered and the ordered from the Gentoo pain, and those generically at a loss of what they lost.
+
+**Councillors**: The members of the higher body known as council, known never to miss an opportunity to miss an opportunity.
