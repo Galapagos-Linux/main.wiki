@@ -63,14 +63,22 @@ Followed by a number of consecutive instances of :facepalm:
 
 **goon**:      Characters of the series of a bygone age, still adored and adorned by NeddySeagoon
 
-**GOON**:      A fallen ??????? with the most recognizable reputation in the Gentoo Project in extremes of black white and 50 shades of grey 
+**GOON**:          A fallen ??????? with the most recognizable reputation in the Gentoo Project in extremes of black white and 50 shades of grey 
 
-**Python**:    A scripting language named after the eclass of dual eastern european authors
+**Python**:        A scripting language named after the eclass of dual eastern european authors
 
-**Anaconda**:  A bigger mistake than a Python
+**Anaconda**:      A bigger mistake than a Python
 
 **RogerX**:        An impertinent and bigoted member of the mainstream of society both preserved and accepted by the mainstream of the Gentoo Project. Enough said
 
-**The Board**:     The combined membership of the members of the ...... project
+**The Board**:    The combined membership of the members of the ...... project
 
-**Incorporator**:  What Oklahoma law says it is
+**Incorporator**: What Oklahoma law says it is
+
+**Trustee**:      The one trusted by the trusters
+
+**NPO**:          Not Profitable Org.  Non Profit Organisation..
+
+**Trademark**:    The mark made ny the tradies
+
+
