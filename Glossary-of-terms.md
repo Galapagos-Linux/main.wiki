@@ -98,7 +98,11 @@ Followed by a number of consecutive instances of :facepalm:
 
 **Overbearing**: The Hard side
 
+**Dogma**: A state inherited by Foxma on good office days. Also known as the dictates of intransigent bureaucracies and the most religiose of the most history ridden and radical religions
+
 **Dogmatic**: The modus operandi of displaced pandas
+
+**Dogmatism**: A statement of rule or dictate drawn from one of the multitudes of religious or secular bibles, available in all good book stores and open source dogmatic distributions 
 
 **Butterfly**: The complement of dog paddle
 
@@ -110,4 +114,8 @@ Followed by a number of consecutive instances of :facepalm:
 
 **Blame**: On over rated over used over learned cop out employed by the under informed under the influence of the underwhelming and unconvincing.  
 
-**Argument**: The rationale of the arguably argumentative delivered and dumped upon both the deserving and the undeserving, along with the good the bad and those who were rushed past hair and makeup 
+**Argument**: The rationale of the arguably argumentative delivered and dumped upon both the deserving and the undeserving, along with the good the bad and those who were rushed past "hair and make up" 
+
+
+
+Oh this is sooo fun
