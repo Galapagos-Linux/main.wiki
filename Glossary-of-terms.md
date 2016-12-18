@@ -125,6 +125,6 @@ Followed by a number of consecutive instances of :facepalm:
 
 **Guilt**: An emotional state known to follow designation of blame, but only in those known to have equipped and gullible enough to succumb to the guilt in the first place.
 
-**Status quo**: The good the bad and all those rushed past "hair and make up" in 'that other' project. Also a term used to refer to a cultural normative standard of behaviour or process, generally assumed to be above ground level and readily observable to those without diplopia and legal blindness
+**Status quo**: The good the bad and all those rushed past "hair and make up" in 'that other' project. Also a term used to refer to a cultural normative standard of behaviour or process, generally assumed to be above ground level and readily observable to those without diplopia or legal blindness
 
 Oh this is sooo fun
