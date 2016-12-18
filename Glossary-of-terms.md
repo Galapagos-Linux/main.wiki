@@ -109,3 +109,5 @@ Followed by a number of consecutive instances of :facepalm:
 **Snowflake**: An individual with the emotional fortitude of an indulged spoilt brat, almost alpha males with pronounced left cerebral hypertrophy, and sooks. This sub culture of otherwise advanced hominids have been frequently observed running to daddy, aka the comedy relief company, of that other project that shall remain brain er nameless. 
 
 **Blame**: On over rated over used over learned cop out employed by the under informed under the influence of the underwhelming and unconvincing.  
+
+**Argument**: The rationale of the arguably argumentative delivered and dumped upon both the deserving and the undeserving, along with the good the bad and those who were rushed past hair and makeup 
