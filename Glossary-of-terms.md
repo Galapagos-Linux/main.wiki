@@ -102,6 +102,10 @@ Followed by a number of consecutive instances of :facepalm:
 
 **Butterfly**: The complement of dog paddle
 
+**Social butterfly**: One known for arriving and departing, and arriving and departing, and arriving and departing, and saying and doing little upon both landing and take off.
+
 **Good kill**: The delusion of acting in servitude of the greater good of the homeland; this endemic social disease is shared by an unexpected duo of quite dissimilar national institutions; the clandestine modern day gestapo, and U.S. law enforcement.
 
 **Snowflake**: An individual with the emotional fortitude of an indulged spoilt brat, almost alpha males with pronounced left cerebral hypertrophy, and sooks. This sub culture of otherwise advanced hominids have been frequently observed running to daddy, aka the comedy relief company, of that other project that shall remain brain er nameless. 
+
+**Blame**: On over rated over used over learned cop out employed by the under informed under the influence of the underwhelming and unconvincing.  
