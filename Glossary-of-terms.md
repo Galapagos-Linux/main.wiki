@@ -92,4 +92,16 @@ Followed by a number of consecutive instances of :facepalm:
 
 **Management**: The art of executing teamwork engendering collaboration and co-operation between members of a body, be it a voluntary interest group or corporate.  It is the feature that distinguishes the sane, the tempered and the ordered from the Gentoo pain, and those generically at a loss of what they lost.
 
-**Councillors**: The members of the higher body known as council, known never to miss an opportunity to miss an opportunity.
+**Councillors**: The members of the higher body known as council, known for never missing an opportunity to miss an opportunity.
+
+**Bullying**: Something between comrel and war crimes
+
+**Overbearing**: The Hard side
+
+**Dogmatic**: The modus operandi of displaced pandas
+
+**Butterfly**: The complement of dog paddle
+
+**Good kill**: The delusion of acting in servitude of the greater good of the homeland; this endemic social disease is shared by an unexpected duo of quite dissimilar national institutions; the clandestine modern day gestapo, and U.S. law enforcement.
+
+**Snowflake**: An individual with the emotional fortitude of an indulged spoilt brat, almost alpha males with pronounced left cerebral hypertrophy, and sooks. This sub culture of otherwise advanced hominids have been frequently observed running to daddy, aka the comedy relief company, of that other project that shall remain brain er nameless. 
