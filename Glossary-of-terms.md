@@ -79,7 +79,7 @@ Followed by a number of consecutive instances of :facepalm:
 
 **NPO**:          Not Profitable Org.  Non Profit Organisation..
 
-**Trademark**:    The mark made ny the tradies
+**Trademark**:    The mark made by the tradies
 
 **bash**: a package used to operate the object used to apply force to the head of the recipient
 
