@@ -20,7 +20,37 @@ Let the games begin: :smile:
 
 **mentoree**:   A term derived as a variant to the term mentee, used in the Gentoo project. A mentoree is a user who had a designated mentor developer in 'training' to become a _developer_
 
-**mentor**:    S developer overseeing the path and journey of a _mentoree_ 
+**mentor**:     A developer overseeing the path and journey of a _mentoree_ 
 
 **console**:    The window provided in gui form of a unix style shell 
+
+**Foundation**:       Please write me
+
+this is an important one and needs much reviewing / possible tweaking
+
+**Personal attack**   A statement or comment that demeans or undermines the standing of personal attributes of another, to whom the comment was delivered. These attributes include the following:
+
+1. character
+
+2. attributes of identity, namely gender, sexual preference, ethnicity (the things that are immutable)
+
+3. nationality
+
+4. intellect
+
+5. moral integrity
+
+This being highly prone to impact of both intent and context of such an exchange, any decision made regarding sucn ah attack need also align with the expanded descriptions set in "this link not yet set"
+
+**Political correctness**: For all established and demonstrable attributes of this social typhoon, please go to
+
+* Amynka, gentoo developer
+* wraeth, hero of above gentoo developer
+* gokturk, ditto
+* member list, comrel, Gentoo project
+* member list, council, Gentoo project
+* #gentoo-proxy-maint, irc.freenode
+* generic western Europe 
+
+
 
