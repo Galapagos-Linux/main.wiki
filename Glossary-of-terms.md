@@ -32,7 +32,7 @@ this is an important one and needs much reviewing / possible tweaking
 
 1. character
 
-2. attributes of identity, namely gender, sexual preference, ethnicity (the things that are immutable)
+2. attributes of identity: gender, sexual preference, ethnicity (attributes that are immutable)
 
 3. nationality
 
@@ -40,7 +40,10 @@ this is an important one and needs much reviewing / possible tweaking
 
 5. moral integrity
 
+6. Technical competence
+
 This being highly prone to impact of both intent and context of such an exchange, any decision made regarding sucn ah attack need also align with the expanded descriptions set in "this link not yet set"
+
 
 **Political correctness**: For all established and demonstrable attributes of this social typhoon, please go to
 
@@ -54,11 +57,14 @@ This being highly prone to impact of both intent and context of such an exchange
 
 Followed by a number of consecutive instances of :facepalm:
 
-**git**:    a well intended but log blowing veremit; also a vcs
+**git**:     a well intended but log blowing veremit; also a vcs
 
-**vcs**:    version control system
+**vcs**:     version control system
 
-**goon**:   characters of the series of a bygone age, still adored and adorned by NeddySeagoon
+**goon**:    characters of the series of a bygone age, still adored and adorned by NeddySeagoon
 
-**GOON**:   a fallen ??????? with the most recognizable reputation in the Gentoo Project 
+**GOON**:    a fallen ??????? with the most recognizable reputation in the Gentoo Project 
 
+**Python**:  A scripting language named after the eclass of dual eastern european authors
+
+**RogerX**:  An impertinent and bigoted member of the mainstream of society both preserved and accepted by the mainstream of the Gentoo Project. Enough said 
