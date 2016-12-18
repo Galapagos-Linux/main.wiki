@@ -52,5 +52,7 @@ This being highly prone to impact of both intent and context of such an exchange
 * #gentoo-proxy-maint, irc.freenode
 * generic western Europe 
 
+Followed by a number of consecutive instances of :facepalm:
+
 
 
