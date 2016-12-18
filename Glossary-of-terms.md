@@ -54,5 +54,11 @@ This being highly prone to impact of both intent and context of such an exchange
 
 Followed by a number of consecutive instances of :facepalm:
 
+**git**:    a well intended but log blowing veremit; also a vcs
 
+**vcs**:    version control system
+
+**goon**:   characters of the series of a bygone age, still adored and adorned by NeddySeagoon
+
+**GOON**:   a fallen ??????? with the most recognizable reputation in the Gentoo Project 
 
