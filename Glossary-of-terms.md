@@ -85,8 +85,7 @@ Followed by a number of consecutive instances of :facepalm:
 
 **User**: The creatures great and small and miniscule and w/e to whom the Galapagos developers service and deliver the Galapagos o/s. Also the state that leads up to and including _mentoree_.
 
-**Lead**: The thing that expands to Pb in the periodic table. Also the things listed in pages of the Gentoo pain projects posing as responsible, informed & conscientious role models of the most desirable, stoic and tinny kind.
-(Yes the contradictions come in multiple layers, consistent only with the gentoo way^TM)
+**Lead**: The thing (metal apparently) that expands to Pb in the periodic table. Also the things listed in pages of the Gentoo pain projects posing as responsible, informed & conscientious role models of the most desirable, stoic and tinny kind. (Yes the contradictions come in multiple layers, consistent only with the gentoo way^TM)
 
 **Leader**: The things absent in the realm of the Gentoo project but works in progress in the fledgling Galapagos
 
@@ -124,4 +123,5 @@ Followed by a number of consecutive instances of :facepalm:
 
 **Grok:** The art of resolving "wtf is going on in there?"
 
+**Guilt**: An emotional state known to follow designation of blame, but only in those known to have equipped and gullible enough to succumb to the guilt in the first place. 
 Oh this is sooo fun
