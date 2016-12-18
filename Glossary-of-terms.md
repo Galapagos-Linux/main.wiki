@@ -111,7 +111,7 @@ Followed by a number of consecutive instances of :facepalm:
 
 **Bad kill**:  Ooooopsie. lemme try that again?
 
-**Kill**: Got him. Also the process executed (excuse the pun) upon dull colourless and boring unwanted spawned processes in 'unix with a kernel', aka 'my broken system'.
+**Kill**: ~~Got him~~. Also the process executed (excuse the pun) upon dull colourless and boring unwanted spawned processes in 'unix with a kernel', aka '~~my broken system~~'.
 
 **Snowflake**: An individual with the emotional fortitude of an indulged spoilt brat, almost alpha males with pronounced left cerebral hypertrophy, and sooks. This sub culture of otherwise advanced hominids have been frequently observed running to daddy, aka the comedy relief company, of that other project that shall remain brain er nameless. 
 
@@ -123,5 +123,8 @@ Followed by a number of consecutive instances of :facepalm:
 
 **Grok:** The art of resolving "wtf is going on in there?"
 
-**Guilt**: An emotional state known to follow designation of blame, but only in those known to have equipped and gullible enough to succumb to the guilt in the first place. 
+**Guilt**: An emotional state known to follow designation of blame, but only in those known to have equipped and gullible enough to succumb to the guilt in the first place.
+
+**Status quo**: The good the bad and all those rushed past "hair and make up" in 'that other' project. Also a term used to refer to a cultural normative standard of behaviour or process, generally assumed to be above ground level and readily observable to those without diplopia and legal blindness
+
 Oh this is sooo fun
