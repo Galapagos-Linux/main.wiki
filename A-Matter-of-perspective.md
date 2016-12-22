@@ -14,30 +14,56 @@ How often has someone said on probing a social, moral  or ethical scenario in wh
 This is an easy one to take on since it consists of a technical component at its core. The emotive element is clearly evident in the author appearing to take exception to what appears to be review / comment on the ebuild. So where does perspective come into play?
 
 The perspective of both user and reviewer are relevant. Taking the reviewer; Is the perspective:
-that of an experienced dev
-that of a neophyte dev
-that of a brash teenager trying to impress
-that of a mature and patient individual, known for going to pains to be considerate and careful with critique
-that of one unfamiliar with technical terms and ebuild style
-that of a project manager accustomed to critiquing code with the gaol of achieving a fix in the shortest possible time frame.
-that of a known grump from a known grumpy culture working in a known corporate grump melting pot, on a bad office day.
+* that of an experienced dev
+* that of a neophyte dev
+* that of a brash teenager trying to impress
+* that of a mature and patient individual, known for going to pains to be considerate and careful with critique
+* that of one unfamiliar with technical terms and ebuild style
+* that of a project manager accustomed to critiquing code with the gaol of achieving a fix in the shortest possible time frame.
+* that of a known grump from a known grumpy culture working in a known corporate grump melting pot, on a bad office day.
 
 An alternative term to perspective might in fact be represented by 'the context', which would similarly make uch factors clear if extrapolated from this scenario.
 
-Taking the author then: Is the perspective:
-that of a total newbie on the first ever effort
-that of an advanced user familiar with various eclasses and expressions of bash syntax
-that of a user who thinks bash is what happens to him if he gets it wrong
-that of a mentoree with an established record of effective ebuilds ahthored and committed to a tree
-that of a neophyte dev unconvinced of the right of  fellow devs to harshlt critique on the basis of having been devs longer.
+Taking the author then; Is the perspective:
+* that of a total newbie on the first ever effort
+* that of an advanced user familiar with various eclasses and expressions of bash syntax
+* that of a user who thinks bash is what happens to him if he gets it wrong
+* that of a mentoree with an established record of effective ebuilds ahthored and committed to a tree
+* that of a neophyte dev unconvinced of the right of  fellow devs to harshlt critique on the basis of having been devs longer.
 
-It is easy to see how any of these ways of taking a stance on working an ebuild will immediately and dramtically have effect upon the final state of a critique. The point is of course, how likely are each of the participants to have awareness and a capacity to take these into account, once each starts typing or talking.
+It is easy to see how any of these ways of taking a stance on working an ebuild will immediately and dramatically have effect upon the final state of a critique. The point is of course, how likely are each of the participants to have awareness and a capacity to take these into account, once each starts typing or talking.
 
 ## Scene 2
 
-"You generally make me madder than the rabbit at Alice's tea party"
+"You generally make me madder than the Hatter and the rabbit at Alice's tea party"
  
-This is purely and solely a comment of a 'social' nature, imagine delivered in a typical IRC channel from one user to another. Technical factors here will play little part.
+This is purely and solely a comment of a 'social' nature, imagine delivered in a typical IRC channel from one user to another. Technical factors here will play little part. The comment can be taken clearly in many ways, but what the part of perspective. Firstly, the sender of the statement.
+
+The sender makes the statement with a perspective that 
+
+* All but the most socially deprived of childhoods know of the Mad hatter and the tea party in Wonderland, therefore receiver is **expected** to comprehend the state and nature of the mythical characters 
+* The comment uses innocent analogy of commonly known and understood characters
+* The comment makes such an obvious use of symbolism that the meaning is clear
+* The comment makes a risky use of a culturally specific metaphor that sender white knuckles while waiting to see how it is received
+* The comment uses literary license and can only be considered harmless
+
+The receiver:
+* I never read that story, so I do not know what this is saying
+* I read the story and its relevance here leaves my wondering
+* I don't take kindly to any implication of madness on my part
+* I don't drink tea
+* Rabbits are vermin and the metaphor leaves me heaving
+* Folk with funny hats would indeed be mad so I get it
+* Use of a child's fantasy implies childishness on my part by unconditional implication
+* The use of Alice in Wonderland's journey works on me
+
+Clearly there is neither right nor wrong on the part of either party, be it the tea party or the local cafe bar :smile:  
+
+Is it beginning to become clear now that almost any innocent or simple comment has a potential of carrying with it some invisible and unexpected baggage that can innocently become a grenade in an otherwise standard and inoffensive exchange. The key factors that decided whether this will occur are largely both personal and chronological maturity, cultural exposure communication and the norms held internally, and the brand of the tea at the party :1st_place_medal: 
+ 
+
+
+
 
 
 
