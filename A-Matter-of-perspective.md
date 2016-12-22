@@ -5,7 +5,7 @@ This page is planned to be one of a short series that addresses the abstract con
 
 How often has someone said on probing a social, moral  or ethical scenario in which dissent or disagreement is present; "Well, it depends". Does this response leave you as cold and chilled as it does I? Well, it depends on whether the sky is blue or amber red, because it is dusk, or royal black on a moonless night........ True enough, but the salient issues here is that the potential list of 'dependencies' on almost any intangible topic is so immense, and obvious, that retort "It depends" is al close to unhelpful as unhelpful or even meaningless gets. Let's instead narrow this down to a shorter and manageable list options that are at least manageable and meaningful in attempting to debunk, or analyse, such a scenario. Let's begin with the effect of **perspective**.
 
-"Well, it _depends_ upon one's _perspective_. These are impacted by the usual extended list of religious, ethnic, educational, cultural backgrounds and so forth, arguable an equally long potential list of 'social factors'. However, rather than to give up, let's concoct just a few simple examples that firstly illustrate a common scenario, and secondly, look at some practical 'perspective types' that, without question, impact upon the scenario.
+"Well, it _depends_ upon one's _perspective_. These are impacted by the usual extended list of religious, ethnic, educational, cultural backgrounds and so forth, arguably an equally long potential list of 'social factors'. However, rather than to give up, let's concoct just a few simple examples that firstly illustrate a common scenario, and secondly, look at some practical 'perspective types' that, without question, impact upon the scenario.
 
 ## Scene 1 
 
