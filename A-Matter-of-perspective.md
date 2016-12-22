@@ -78,6 +78,8 @@ Developers ought support packages according to the realities of userland's and a
 Developers are expected to be leaders and trend setters despite the desire of upstream to cling to the past
 Roll on Python 4
 
+## Summary
+
 The key lessons from a study of perspective are clear:
 not all can be respected by all participants at any one time.
 The merit of a perspective is not purely based upon a right or wrong status
