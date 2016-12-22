@@ -54,8 +54,8 @@ The receiver:
 * I don't drink tea
 * Rabbits are vermin and the metaphor leaves me heaving
 * Folk with funny hats would indeed be mad so I get it
-* Use of a child's fantasy implies childishness on my part by unconditional implication
-* The use of Alice in Wonderland's journey works on me
+* Use of a child's fantasy implies childishness on my part by implication, unconditionally
+* The use of Alice's journey in Wonderland has legitimacy as a reference tool
 
 Clearly there is neither right nor wrong on the part of either party, be it the tea party or the local cafe bar :smile:  
 
