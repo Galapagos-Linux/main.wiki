@@ -14,6 +14,11 @@ Here's a list of things that need to be done.
 * Rebrand
 * Spin live CD's
 * Add more stuff that we should have that Gentoo doesn't (Steam would be nice, for instance...)
+* Import / copy documentations from gentoo; dev manual, HowTos, Installation guide.
+* Decide on state of GLEPs in Galapagos; make anew, import from gentoo.
+* Decide upon the meta structure of both panels of members and forum type services (Mailing lists, bugzilla)
+* Policies regarding entities and structure within a bugzilla; email addresses, tier of user / developer
+* Mirror of galapagos for users to enter pull requests (covered in the infra phase) 
 
 # Nice to have
 * Binary integration with apk from @awilfox and Adélie Linux
