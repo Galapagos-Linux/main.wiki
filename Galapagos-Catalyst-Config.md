@@ -2,13 +2,13 @@ This is a guide to configuring and using Catalyst to roll your own stage
 tarballs to facilitate a fresh Galapagos Linux install until we have
 infrastructure to host stage 3 tarballs and LiveCD's.
 
-1. install Catalyst from portage packager.
+. install Catalyst from portage packager.
     emerge --ask dev-util/catalyst
 
-2. Download/Clone a copy of the portage tree from github
+. Download/Clone a copy of the portage tree from github
     git clone https://github.com/Galapagos-Linux/main.git
 
-3. Modify the catalyst config to utilse the new repository and a few other
+. Modify the catalyst config to utilse the new repository and a few other
 options.
     vi /etc/catalyst/catalyst.conf
     changes to make:
@@ -38,6 +38,7 @@ options.
     Create a directory dedicated to the portage configuration used for the
     catalyst build system.
         cp -r /etc/portage/ <catalyst configdir>
+    Edit to meet your requirements and catalyst configured dirs.
 
 . Create a portage snapshot
     catalyst -s <name of snapshot>
